@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LR Construction | Handyman & Remodeling in Athens, GA</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+    header {
+      background-color: #2e3b4e;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    h2 {
+      color: #2e3b4e;
+      margin-top: 40px;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .services-list, .reviews {
+      list-style: none;
+      padding-left: 0;
+    }
+    .services-list li, .reviews li {
+      margin-bottom: 10px;
+      padding-left: 20px;
+      position: relative;
+    }
+    .services-list li::before, .reviews li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #4CAF50;
+    }
+    .contact-box {
+      background: #2e3b4e;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 30px;
+    }
+    .button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+      margin-top: 20px;
+    }
+    footer {
+      background-color: #ddd;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+    .star-rating {
+      color: #FFD700;
+      font-size: 1.2em;
+    }
+    .review {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 15px;
+    }
+    .review strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LR Construction</h1>
+    <p>Reliable Handyman & Remodeling Services | Athens, GA | Since 2004</p>
+  </header>
+
+  <section>
+    <h2>Welcome!</h2>
+    <p>Looking for someone you can trust with your home projects? You've found the right guy. Since 2004, LR Construction has helped homeowners around Athens, Georgia with dependable, high-quality handyman and remodeling services.</p>
+    
+    <h2>Services We Offer</h2>
+    <ul class="services-list">
+      <li>General Handyman Repairs</li>
+      <li>Roofing Repairs & Replacements</li>
+      <li>Custom Tile Showers</li>
+      <li>Interior Painting</li>
+      <li>Decks & Porch Construction or Repairs</li>
+      <li>Landscaping & Yard Clean-Up</li>
+      <li>Mulch, Gravel, Rock, & Dirt Delivery</li>
+      <li>Tractor Work & Bush Hogging</li>
+    </ul>
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review">
+      <strong>Jasmine T. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>LR Construction built a beautiful screened-in porch for us. It looks amazing and adds so much value to our home.</p>
+    </div>
+
+    <div class="review">
+      <strong>David M. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>Our roof was leaking badly. Larry came out the same day, diagnosed the issue, and had it fixed in no time. Highly recommended!</p>
+    </div>
+
+    <div class="review">
+      <strong>Maria H. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>The tile shower LR Construction installed looks like something out of a luxury magazine. Excellent craftsmanship!</p>
+    </div>
+
+    <div class="review">
+      <strong>Tom S. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>Very impressed with the deck rebuild. It’s sturdy, spacious, and done on time. Couldn’t be happier.</p>
+    </div>
+
+    <div class="review">
+      <strong>Emily R. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>I’ve used LR Construction for roof repairs and interior painting. Always professional and dependable.</p>
+    </div>
+
+    <div class="review">
+      <strong>Greg D. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>They delivered gravel and dirt for my landscaping project right on schedule. Fast, easy, and affordable!</p>
+    </div>
+
+    <div class="review">
+      <strong>Nina K. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>The tile work in our bathroom turned out amazing. The attention to detail was top notch.</p>
+    </div>
+
+    <div class="review">
+      <strong>Mark B. – ⭐⭐⭐⭐⭐</strong>
+      <p class="star-rating">★★★★★</p>
+      <p>Had some deck repairs done — everything looks brand new again. Great pricing and communication throughout.</p>
+    </div>
+
+    <p>👉 <a href="#" target="_blank">Click here to leave your own review</a></p>
+
+    <h2>Get in Touch</h2>
+    <div class="contact-box">
+      <p><strong>Call or Text:</strong> <a href="tel:7062551263" style="color: #90ee90;">706-255-1263</a></p>
+      <p><strong>Email:</strong> <a href="mailto:lrconstruction01@yahoo.com" style="color: #90ee90;">lrconstruction01@yahoo.com</a></p>
+      <p><strong>Service Area:</strong> Athens, GA + nearby counties</p>
+      <a class="button" href="#quote">Request a Free Quote</a>
+    </div>
+
+    <h2>Why Choose LR Construction?</h2>
+    <ul class="services-list">
+      <li>Over 20 years of experience</li>
+      <li>Locally owned and operated</li>
+      <li>Affordable & honest pricing</li>
+      <li>Top-quality workmanship</li>
+    </ul>
+
+    <h2 id="quote">Ready to Start?</h2>
+    <p>Click below to call now and schedule your free estimate.</p>
+    <a class="button" href="tel:7062551263">Call Now</a>
+  </section>
+
+  <footer>
+    &copy; 2025 LR Construction. All rights reserved. Athens, GA
+  </footer>
+
+</body>
+</html>
+
+    <!-- Add this section inside the <body>, preferably after "Why Choose LR Construction?" -->
+
+<h2>Before & After Projects</h2>
+<p>Here are just a few examples of our work — from roofing and decks to tile showers. Quality you can see!</p>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between;">
+
+  <!-- Deck -->
+  <div style="flex: 1 1 45%; background: #fff; padding: 10px; border-radius: 8px;">
+    <h3>Deck Rebuild</h3>
+    <p><strong>Before:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=Old+Deck" alt="Old deck" style="width:100%; border-radius:6px;" />
+    <p><strong>After:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=New+Deck" alt="New deck" style="width:100%; border-radius:6px;" />
+  </div>
+
+  <!-- Roof -->
+  <div style="flex: 1 1 45%; background: #fff; padding: 10px; border-radius: 8px;">
+    <h3>Roof Replacement</h3>
+    <p><strong>Before:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=Old+Roof" alt="Old roof" style="width:100%; border-radius:6px;" />
+    <p><strong>After:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=New+Roof" alt="New roof" style="width:100%; border-radius:6px;" />
+  </div>
+
+  <!-- Tile Shower -->
+  <div style="flex: 1 1 45%; background: #fff; padding: 10px; border-radius: 8px; margin-top: 20px;">
+    <h3>Custom Tile Shower</h3>
+    <p><strong>Before:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=Old+Bathroom" alt="Old bathroom" style="width:100%; border-radius:6px;" />
+    <p><strong>After:</strong></p>
+    <img src="https://via.placeholder.com/400x250?text=New+Tile+Shower" alt="New tile shower" style="width:100%; border-radius:6px;" />
+  </div>
+
+</div>
